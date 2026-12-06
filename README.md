@@ -8,8 +8,9 @@ Ein daraus erzeugter Debug-Build ist weder ein reproduzierbarer aktueller TRAKUN
 
 ## Verbindliche TRAKUNA-Quellen
 
-- **Aktive Android-App:** [mouzzlii/Fuck – TRAKUNA](https://github.com/mouzzlii/Fuck)
-- **Kanonische Integrationsarchitektur und Carrier-Verträge:** [mouzzlii/multi-carrier-gateway](https://github.com/mouzzlii/multi-carrier-gateway)
+- **Aktive TRAKUNA-2.0-Entwicklung:** [mouzzlii/Pakete-Scanner](https://github.com/mouzzlii/Pakete-Scanner), aktuelle Draft-Kette [PR #36](https://github.com/mouzzlii/Pakete-Scanner/pull/36) → [PR #38](https://github.com/mouzzlii/Pakete-Scanner/pull/38); TEST ONLY, nicht gemergt.
+- **Frühere TRAKUNA-1.x-Referenz:** [mouzzlii/Fuck](https://github.com/mouzzlii/Fuck).
+- **Kanonische Integrationsarchitektur und Carrier-Verträge:** [mouzzlii/multi-carrier-gateway](https://github.com/mouzzlii/multi-carrier-gateway).
 
 Neue Paketshop-, Scanner-, Carrier-, Einstellungs- und Druckfunktionen gehören ausschließlich in die TRAKUNA-App. Carrier-Registry und Adapterverträge werden ausschließlich im Gateway gepflegt.
 
